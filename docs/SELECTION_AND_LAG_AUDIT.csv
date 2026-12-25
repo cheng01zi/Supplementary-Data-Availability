@@ -1,0 +1,10 @@
+script_path,unrounded_mae_min_and_exact_tie_rmse_pattern,rounding_of_mae_detected
+R/03_best_model_selection/7_r-lb_results.r,False,False
+R/03_best_model_selection/neonatal_encephalopathy_nation.r,True,False
+R/03_best_model_selection/neonatal_encephalopathy_region.r,True,False
+R/03_best_model_selection/neonatal_jaundice_nation.r,True,False
+R/03_best_model_selection/neonatal_jaundice_region.r,True,False
+R/03_best_model_selection/neonatal_sepsis_nation.r,True,False
+R/03_best_model_selection/neonatal_sepsis_region.r,True,False
+R/03_best_model_selection/preterm_birth_nation.r,True,False
+R/03_best_model_selection/preterm_birth_region.r,True,False

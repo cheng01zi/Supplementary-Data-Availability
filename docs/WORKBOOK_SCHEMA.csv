@@ -1,0 +1,25 @@
+﻿file_path,worksheet_name_as_supplied,row_count_including_header,column_count,header_fields
+data/input/advanced_maternal_age_1990_2021_forecast.xlsx,Sheet 1,1,1,location
+data/input/advanced_maternal_age_preg9019.xlsx,Sheet1,6781,13,measure; location; sex; year; val_all; val_3554; upper_all; upper_3554; lower_all; lower_3554; old; old_upper; old_lower
+data/input/advanced_maternal_age_preg9021.xlsx,Sheet1,7233,13,measure; location; sex; year; val_all; val_3554; upper_all; upper_3554; lower_all; lower_3554; old; old_upper; old_lower
+data/input/live_births10-54.xlsx,live_births_region,14627,9,measure; location; sex; age; metric; year; val; upper; lower
+data/input/live_births_nation.xlsx,live_births_nation,6529,9,measure; location; sex; age; metric; year; val; upper; lower
+data/input/location.xlsx,region_order_copy,232,1,location
+data/input/locationsdi_9019.xlsx,Sheet 1,1,1,location
+data/input/sdi2021.xlsx,sheet1,807,31,location; 1990; 1991; 1992; 1993; 1994; 1995; 1996; 1997; 1998; 1999; 2000; 2001; 2002; 2003; 2004; 2005; 2006; 2007; 2008; 2009; 2010; 2011; 2012; 2013; 2014; 2015; 2016; 2017; 2018; 2019
+data/input/sdi2021_2f3913c.xlsx,sheet1,807,31,location; 1990; 1991; 1992; 1993; 1994; 1995; 1996; 1997; 1998; 1999; 2000; 2001; 2002; 2003; 2004; 2005; 2006; 2007; 2008; 2009; 2010; 2011; 2012; 2013; 2014; 2015; 2016; 2017; 2018; 2019
+data/input/sdi_1990_2021.xlsx,Sheet 1,7233,3,location; year; SDI
+data/input/sdi_1990_2021_forecast.xlsx,Sheet 1,1,1,location
+data/processed/main_analysis_inputs/forecast__2021_nation_population.xlsx,Sheet1,1633,22,location; sex; age; cause; year; val; upper; lower; SDI; old; model_final; prediction_final; preupper_final; prelower_final; RMSE_final; MAE_final; MAPE_final; sig_final; change_final; rc_final; source_file; population
+data/processed/main_analysis_inputs/forecast__2021_region_population.xlsx,Sheet1,177,22,location; sex; age; cause; year; val; upper; lower; SDI; old; model_final; prediction_final; preupper_final; prelower_final; RMSE_final; MAE_final; MAPE_final; sig_final; change_final; rc_final; source_file; population
+data/processed/main_analysis_inputs/forecast__9421_nation_population.xlsx,Sheet1,22849,22,location; sex; age; cause; year; val; upper; lower; SDI; old; model_final; prediction_final; preupper_final; prelower_final; RMSE_final; MAE_final; MAPE_final; sig_final; change_final; rc_final; source_file; population
+data/processed/main_analysis_inputs/forecast__9421_region_population.xlsx,Sheet1,2465,22,location; sex; age; cause; year; val; upper; lower; SDI; old; model_final; prediction_final; preupper_final; prelower_final; RMSE_final; MAE_final; MAPE_final; sig_final; change_final; rc_final; source_file; population
+data/processed/main_analysis_inputs/live_birthscount.xlsx,live_births_region,7395,9,measure; location; sex; age; metric; year; population; upper; lower
+data/processed/main_analysis_inputs/materdistotal_nation_astsdipop_advanced_maternal_agelpst.xlsx,Sheet 1,365569,12,measure; location; sex; age; cause; metric; year; val; upper; lower; SDI; livepop
+data/processed/main_analysis_inputs/materdistotal_region_astsdipop_advanced_maternal_agelpst.xlsx,Sheet 1,39425,12,measure; location; sex; age; cause; metric; year; val; upper; lower; SDI; livepop
+data/processed/main_analysis_inputs/neodistotal_nation_sdi_pop_advanced_maternal_age.xlsx,Sheet 1,32641,12,measure; location; sex; age; cause; metric; year; val; upper; lower; SDI; old
+data/processed/main_analysis_inputs/neodistotal_region_sdi_pop_advanced_maternal_age.xlsx,Sheet 1,3521,12,measure; location; sex; age; cause; metric; year; val; upper; lower; SDI; old
+data/processed/main_analysis_inputs/observed__nation_population.xlsx,Sheet 1,1,1,measure
+data/processed/main_analysis_inputs/observed__region_population.xlsx,Sheet 1,1,1,measure
+data/processed/main_analysis_inputs/women_of_reproductive_agecount.xlsx,Sheet 1,50625,9,measure; location; sex; age; metric; year; population; upper; lower
+data/processed/main_analysis_inputs/women_of_reproductive_agecount_0a347c4.xlsx,Sheet1,57857,9,measure; location; sex; age; metric; year; population; upper; lower

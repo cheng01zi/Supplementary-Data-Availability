@@ -1,0 +1,20 @@
+Intended R version: 4.4.2
+
+Packages referenced in the source scripts (not a version lock):
+forecast
+prophet
+xgboost
+dplyr
+tidyr
+purrr
+readxl
+writexl
+openxlsx
+tibble
+lubridate
+ggplot2
+stringr
+broom
+here
+
+Exact package versions must be captured from the validated R 4.4.2 environment. See docs/ENVIRONMENT_LOCKING.md.
